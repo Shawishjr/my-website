@@ -41,6 +41,15 @@ body {
   object-fit: cover;
 }
 
+@media (max-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-image {
+    order: -1;
+  }
+}
+
 .eyebrow {
   text-transform: uppercase;
   letter-spacing: 0.2em;
