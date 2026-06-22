@@ -25,6 +25,22 @@ body {
   color: white;
 }
 
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 420px);
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 1.5rem;
+  box-shadow: 0 30px 60px rgba(15, 23, 42, 0.25);
+  object-fit: cover;
+}
+
 .eyebrow {
   text-transform: uppercase;
   letter-spacing: 0.2em;
